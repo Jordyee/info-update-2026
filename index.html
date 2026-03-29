@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Menghubungkan...</title>
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/loading.css">
+  <link rel="stylesheet" href="css/reveal.css">
+</head>
+<body>
+
+  <!-- ========================================
+       FASE 1: LOADING SCREEN
+       Layar loading palsu dengan spinner
+       ======================================== -->
+  <div id="loading-screen">
+    <div class="spinner"></div>
+    <p class="loading-text">Menghubungkan ke server media...</p>
+  </div>
+
+  <!-- ========================================
+       FASE 2: REVEAL SCREEN
+       Terminal hacker — data perangkat korban
+       ======================================== -->
+  <div id="reveal-screen">
+    <div class="terminal-container">
+
+      <p class="alert-header">🚨 SIMULASI KEAMANAN SIBER: JANGAN PANIK! 🚨</p>
+      <p class="alert-sub">Ini adalah simulasi edukasi dari <strong>Kelompok 1</strong>.</p>
+
+      <hr class="divider">
+
+      <p class="section-title">&#9608; DATA PERANGKAT ANDA TELAH TERBACA</p>
+      <p class="lesson-block" style="margin-bottom:16px;">
+        Meskipun Anda tidak mengunduh file apa pun atau mengisi formulir, hanya dengan
+        mengklik tautan, browser Anda secara otomatis memberikan informasi ini kepada situs web:
+      </p>
+
+      <div class="data-block">
+        <span class="label">OS &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;: </span>
+        <span class="value" id="data-os">—</span><br>
+        <span class="label">Browser &nbsp;&nbsp;&nbsp;: </span>
+        <span class="value" id="data-browser">—</span><br>
+        <span class="label">Resolusi &nbsp;&nbsp;: </span>
+        <span class="value" id="data-resolution">—</span><br>
+        <span class="label">Bahasa &nbsp;&nbsp;&nbsp;&nbsp;: </span>
+        <span class="value" id="data-language">—</span><br>
+        <span class="label">Baterai &nbsp;&nbsp;&nbsp;: </span>
+        <span class="value" id="data-battery">—</span>
+      </div>
+
+      <hr class="divider">
+
+      <p class="section-title">&#9608; PELAJARAN PENTING</p>
+      <p class="lesson-block">
+        Penjahat siber menggunakan taktik ini (<strong>Reconnaissance</strong>) untuk
+        mengetahui detail perangkat Anda guna merancang serangan yang lebih spesifik
+        atau melacak Anda secara online.
+      </p>
+
+      <div class="tip-box">
+        <strong>💡 TIPS:</strong> Selalu waspada terhadap tautan yang tidak dikenal,
+        meskipun dikirim oleh teman di grup!
+      </div>
+
+      <p class="lesson-block cursor-blink" style="margin-top:24px; color:#555;">
+        &gt; simulasi_selesai
+      </p>
+
+    </div>
+  </div>
+
+  <!-- Scripts (urutan penting: dependensi dimuat lebih dulu) -->
+  <script src="js/detector.js"></script>
+  <script src="js/battery.js"></script>
+  <script src="js/app.js"></script>
+
+</body>
+</html>
